@@ -1,0 +1,11 @@
+{
+  "features": [
+    "HbA1c_level",
+    "blood_glucose_level"
+  ],
+  "accuracy": {
+    "logistic": 0.95615,
+    "rf": 0.9723,
+    "voting": 0.96205
+  }
+}
